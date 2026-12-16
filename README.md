@@ -20,7 +20,7 @@ Deployed as **[FlexUMS](https://auth.flexums.com/)** — Self-Hosted Portfolio D
 
 Developed by [Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/) at Harokopio University, this project brings together academic administration, teaching organization and student attendance management in an Angular and Spring Boot application backed by MySQL.
 
-[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701)
+[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf)
 
 ## 🌟 Engineering Highlights
 
@@ -82,6 +82,8 @@ This repository is the central showcase; the original application source remains
 | Development model | Individual undergraduate thesis |
 
 The [original Greek thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) documents the academic context, requirements, modelling and implementation of the system.
+
+The [author-approved English thesis edition](thesis/Ioannis_Makris_Thesis_English.pdf) is also available for international readers. It includes the English presentation edition of the academic diagrams; some diagrams were redrawn and may differ structurally from the originals.
 
 ## ✨ Application Functionality
 
@@ -218,6 +220,7 @@ The backend contains one application context smoke test. The frontend declares 6
 - [Engineering overview](docs/engineering-overview.md): individual contribution, implementation details and engineering trade-offs.
 - [Academic background](docs/academic-background.md): thesis context, requirements and academic modelling references.
 - [Original Greek undergraduate thesis — ESTIA](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701): academic requirements, design and implementation context.
+- [English undergraduate thesis (PDF)](thesis/Ioannis_Makris_Thesis_English.pdf): author-approved English edition of the academic documentation.
 - [Greek UML and ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) and [English UML and ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english): academic modelling materials.
 - [Backend repository](https://github.com/john-makris/pms-backend) and [frontend repository](https://github.com/john-makris/pms-frontend): implementation references.
 
