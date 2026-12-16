@@ -1,0 +1,52 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.25", ranksep="0.45", fontname="DejaVu Sans", labelloc=t, label="University Management System — Conceptual Architecture", fontsize=20];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, color="#475569", fontcolor="#172033", margin="0.16,0.10"];
+edge [fontname="DejaVu Sans", fontsize=9, color="#475569", fontcolor="#334155"];
+B [label="Web browser", fillcolor="#f1f5f9"];
+subgraph cluster_web { label="Web serving and routing"; style="rounded,filled"; color="#94a3b8"; fillcolor="#e2e8f0"; fontname="DejaVu Sans"; fontcolor="#172033";
+N [label="Nginx\nStatic hosting\nSPA fallback\nAPI proxy", fillcolor="white"];
+}
+subgraph cluster_front { label="Angular client"; style="rounded,filled"; color="#94a3b8"; fillcolor="#fee2e2"; fontname="DejaVu Sans"; fontcolor="#172033";
+A [label="Angular application", fillcolor="white"];
+G [label="Router and AuthGuard", fillcolor="white"];
+F [label="Feature components", fillcolor="white"];
+U [label="Reactive Forms\nAngular Material", fillcolor="white"];
+D [label="Custom CDK DataSources", fillcolor="white"];
+V [label="Domain services", fillcolor="white"];
+T [label="Custom Authentication\nand Token Handling", fillcolor="white"];
+K [label="Browser localStorage", fillcolor="white", shape=cylinder];
+H [label="HttpClient and HTTP interceptors", fillcolor="white"];
+}
+subgraph cluster_back { label="Spring Boot REST API"; style="rounded,filled"; color="#94a3b8"; fillcolor="#dcfce7"; fontname="DejaVu Sans"; fontcolor="#172033";
+S [label="Spring Security\nJWT filter", fillcolor="white"];
+C [label="REST controllers", fillcolor="white"];
+L [label="Service layer\nBusiness logic", fillcolor="white"];
+Q [label="Semester Course Scheduler", fillcolor="white"];
+X [label="CSV\nXLSX processing", fillcolor="white"];
+R [label="JPA repositories\nHibernate", fillcolor="white"];
+}
+subgraph cluster_data { label="Data persistence"; style="rounded,filled"; color="#94a3b8"; fillcolor="#dbeafe"; fontname="DejaVu Sans"; fontcolor="#172033";
+M [label="MySQL", fillcolor="white", shape=cylinder];
+}
+B -> N [label="Load SPA"];
+N -> A [label="Static assets"];
+A -> G [label=""];
+G -> F [label=""];
+F -> U [label=""];
+F -> D [label=""];
+F -> V [label=""];
+D -> V [label=""];
+A -> T [label=""];
+T -> K [label="Session storage"];
+T -> H [label="Token handling"];
+V -> H [label=""];
+H -> N [label="/api/pms/", constraint=false];
+N -> S [label="/pms/"];
+S -> C [label=""];
+C -> L [label=""];
+C -> R [label="Selected direct access", style=dashed];
+L -> R [label=""];
+L -> X [label=""];
+Q -> L [label="Scheduled updates"];
+R -> M [label=""];
+}

@@ -1,0 +1,56 @@
+flowchart TD
+    B["Web browser"]
+    subgraph web["Web serving and routing"]
+        N["Nginx | Static hosting / SPA fallback / API proxy"]
+    end
+    subgraph front["Angular client"]
+        A["Angular application"]
+        G["Router and AuthGuard"]
+        F["Feature components"]
+        U["Reactive Forms / Angular Material"]
+        D["Custom CDK DataSources"]
+        V["Domain services"]
+        T["Custom Authentication and Token Handling"]
+        K["Browser localStorage"]
+        H["HttpClient and HTTP interceptors"]
+    end
+    subgraph back["Spring Boot REST API"]
+        S["Spring Security / JWT filter"]
+        C["REST controllers"]
+        L["Service layer / Business logic"]
+        Q["Semester Course Scheduler"]
+        X["CSV / XLSX processing"]
+        R["JPA repositories / Hibernate"]
+    end
+    subgraph data["Data persistence"]
+        M["MySQL"]
+    end
+    B -->|Load SPA| N
+    N -->|Static assets| A
+    A --> G
+    G --> F
+    F --> U
+    F --> D
+    F --> V
+    D --> V
+    A --> T
+    T -->|Session storage| K
+    T -->|Token handling| H
+    V --> H
+    H -->|/api/pms/| N
+    N -->|/pms/| S
+    S --> C
+    C --> L
+    C -. Selected direct access .-> R
+    L --> R
+    L --> X
+    Q -->|Scheduled updates| L
+    R --> M
+    classDef webStyle fill:#e2e8f0,stroke:#475569,color:#172033
+    class N webStyle
+    classDef frontStyle fill:#fee2e2,stroke:#475569,color:#172033
+    class A,G,F,U,D,V,T,K,H frontStyle
+    classDef backStyle fill:#dcfce7,stroke:#475569,color:#172033
+    class S,C,L,Q,X,R backStyle
+    classDef dataStyle fill:#dbeafe,stroke:#475569,color:#172033
+    class M dataStyle
