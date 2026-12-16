@@ -26,9 +26,9 @@ Nginx provides reverse proxy functionality, HTTPS termination and request rate l
 
 ## Controlled demonstration access
 
-Authelia provides an additional authentication gateway, separate from the original application-specific authentication and role authorization. Demonstration access is currently pending final security and demo account validation.
+Authelia provides an additional authentication gateway, separate from the original application-specific authentication and role authorization. Demonstration access is available upon owner approval. The four application demo accounts have been confirmed by the project owner.
 
-For project-related inquiries, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/).
+To request demonstration access, contact [Ioannis Makris on LinkedIn](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/). See the [Demo Access Guide](demo-access.md) for access instructions, application demo accounts and usage guidelines.
 
 ## Private remote administration
 

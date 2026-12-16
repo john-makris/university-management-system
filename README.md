@@ -34,13 +34,13 @@ Developed by [Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullsta
 - **API and UI scope:** 16 REST controllers, 124 active HTTP method mapping annotations and 64 Angular components.
 - **Business workflows:** four application roles, student imports, attendance declarations, absence justification and semester-based course status transitions.
 
-## 🌐 Protected Deployment & Demo Access Status
+## 🌐 Protected Deployment & Demo Access
 
-[FlexUMS](https://auth.flexums.com/) is hosted in a protected portfolio demonstration environment. Demonstration access is currently pending final security and demo account validation.
+[FlexUMS](https://auth.flexums.com/) is hosted in a protected portfolio demonstration environment. Demonstration access is available upon owner approval. The four application demo accounts have been confirmed by the project owner.
 
-[![Protected Deployment — Demo Access Pending](https://img.shields.io/badge/Protected%20Deployment-Demo%20Access%20Pending-475569?style=for-the-badge)](https://auth.flexums.com/)
+[![Protected Deployment — Access by Request](https://img.shields.io/badge/Protected%20Deployment-Access%20by%20Request-475569?style=for-the-badge)](docs/demo-access.md)
 
-For project-related inquiries, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/).
+To request demonstration access, contact [Ioannis Makris on LinkedIn](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/). See the [Demo Access Guide](docs/demo-access.md) for access instructions, application demo credentials and usage guidelines.
 
 The application offers four distinct user perspectives: **Administrator, Teacher, Student and Secretary.**
 
@@ -215,6 +215,7 @@ The backend contains one application context smoke test. The frontend declares 6
 
 ## 📚 Documentation
 
+- [Demo Access Guide](docs/demo-access.md): access requests, application demo accounts and usage guidelines.
 - [Full-Stack Application Architecture](docs/architecture.md): conceptual full-stack architecture and editable diagram sources.
 - [Deployment overview](docs/deployment-overview.md): 2026 self-hosted infrastructure, controlled access and verification boundaries.
 - [Engineering overview](docs/engineering-overview.md): individual contribution, implementation details and engineering trade-offs.
