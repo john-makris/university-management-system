@@ -44,6 +44,48 @@ To request demonstration access, contact [Ioannis Makris on LinkedIn](https://ww
 
 The application offers four distinct user perspectives: **Administrator, Teacher, Student and Secretary.**
 
+## 💻 Run FlexUMS Locally
+
+Explore the complete FlexUMS application on your own computer using Docker Compose, without requiring access to the protected online demonstration environment.
+
+The local installation includes:
+
+- Angular frontend served by Nginx.
+- Spring Boot backend.
+- MySQL 8.4.6 database.
+- Automatic database schema, role and administrator initialization.
+- Persistent database storage.
+- Backend and frontend source integration through Git submodules.
+
+Only Git and Docker with Docker Compose are required. No separate installation of Java, Maven, Node.js, Angular or MySQL is necessary.
+
+[![Local Installation Guide](https://img.shields.io/badge/Docker-Run%20FlexUMS%20Locally-2496ED?style=for-the-badge&logo=docker&logoColor=white)](local-installation/README.md)
+
+The local installation has been successfully tested by the project author on Linux (AMD64), including administrator authentication and database persistence after container recreation.
+
+### Choose How to Explore FlexUMS
+
+| | Online Demo | Local Installation |
+| --- | --- | --- |
+| Access | Owner approval required | No access request required |
+| Environment | Self-hosted Raspberry Pi | Your own computer |
+| Installation | Not required | Docker Compose |
+| Database | Shared demonstration environment | Independent local database |
+| Guide | [Demo Access Guide](docs/demo-access.md) | [Local Installation Guide](local-installation/README.md) |
+
+## 📂 Sample Data
+
+Synthetic Excel datasets are included to help users explore the academic administration and student enrollment workflows.
+
+| Dataset | Contents | Purpose |
+| --- | --- | --- |
+| [students_400_updated.xlsx](sample-data/students_400_updated.xlsx) | 400 student records | Bulk student registration |
+| [AM_list.xlsx](sample-data/AM_list.xlsx) | 19 student registration numbers | Course Schedule enrollment |
+
+All included records and account details are fictional and intended exclusively for demonstration and testing.
+
+See the [Sample Data Guide](sample-data/README.md) for additional instructions.
+
 ## Technical Engineering Highlights
 
 | Engineering area | Implementation |
@@ -215,6 +257,8 @@ The backend contains one application context smoke test. The frontend declares 6
 
 ## 📚 Documentation
 
+- [Local Installation Guide](local-installation/README.md): step-by-step installation using Docker Compose.
+- [Sample Data Guide](sample-data/README.md): synthetic Excel datasets for student registration and course enrollment.
 - [Demo Access Guide](docs/demo-access.md): access requests, application demo accounts and usage guidelines.
 - [Full-Stack Application Architecture](docs/architecture.md): conceptual full-stack architecture and editable diagram sources.
 - [Deployment overview](docs/deployment-overview.md): 2026 self-hosted infrastructure, controlled access and verification boundaries.
