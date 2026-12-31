@@ -20,7 +20,7 @@ Deployed as **[FlexUMS](https://auth.flexums.com/)** — Self-Hosted Portfolio D
 
 Developed by [Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/) at Harokopio University, this project brings together academic administration, teaching organization and student attendance management in an Angular and Spring Boot application backed by MySQL.
 
-[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf)
+[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf) · [User Guide](user-guide/README.md)
 
 ## 🌟 Engineering Highlights
 
@@ -85,6 +85,26 @@ Synthetic Excel datasets are included to help users explore the academic adminis
 All included records and account details are fictional and intended exclusively for demonstration and testing.
 
 See the [Sample Data Guide](sample-data/README.md) for additional instructions.
+
+## 📘 Interactive User Guide
+
+Explore FlexUMS through a complete, step-by-step academic scenario spanning all four application roles: **Administrator, Teacher, Student and Secretary**.
+
+The User Guide includes **15 interactive walkthroughs**, created with Scribe and organized into five consecutive learning sections:
+
+| Section | Chapters | Workflows |
+| --- | :---: | --- |
+| Academic Administration | 01–05 | Administrator login, academic environment setup, bulk student registration, staff account creation and course scheduling |
+| Teaching & Class Organization | 06–07 | Lecture creation and class group configuration |
+| Student Enrollment | 08–09 | Class group subscription and membership management |
+| Class Sessions & Attendance | 10–12 | Class session creation, attendance declaration and attendance management |
+| Absence Justification | 13–15 | Application submission, evaluation and status tracking |
+
+Each walkthrough includes step-by-step instructions, annotated screenshots and contextual guidance based on the actual application interface.
+
+The guide supports both the protected online demonstration environment and an independent local installation using Docker Compose. Synthetic sample datasets are provided to reproduce the academic scenario locally.
+
+[![Interactive User Guide](https://img.shields.io/badge/FlexUMS-Interactive%20User%20Guide-0F766E?style=for-the-badge&logo=readthedocs&logoColor=white)](user-guide/README.md)
 
 ## Technical Engineering Highlights
 
@@ -257,6 +277,7 @@ The backend contains one application context smoke test. The frontend declares 6
 
 ## 📚 Documentation
 
+- [Interactive User Guide](user-guide/README.md): 15 step-by-step interactive walkthroughs covering all four application roles and a complete academic scenario.
 - [Local Installation Guide](local-installation/README.md): step-by-step installation using Docker Compose.
 - [Sample Data Guide](sample-data/README.md): synthetic Excel datasets for student registration and course enrollment.
 - [Demo Access Guide](docs/demo-access.md): access requests, application demo accounts and usage guidelines.
