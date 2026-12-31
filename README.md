@@ -14,13 +14,15 @@ Deployed as **[FlexUMS](https://auth.flexums.com/)** — Self-Hosted Portfolio D
 
 ![Original Development — No AI](https://img.shields.io/badge/Original%20Development-No%20AI-475569?style=flat-square)
 
+[![Real-World Problems Solved](https://img.shields.io/badge/FlexUMS-Real--World%20Problems%20Solved-0F766E?style=for-the-badge)](./real-world-problems-solved/README.md)
+
 ### 🌟 Independently designed. Hand-written code. Built from the ground up. No AI-assisted development.
 
 **One developer. One undergraduate thesis. ~3,500 hours of individual engineering effort. Zero AI-generated application code.**
 
 Developed by [Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/) at Harokopio University, this project brings together academic administration, teaching organization and student attendance management in an Angular and Spring Boot application backed by MySQL.
 
-[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf) · [User Guide](user-guide/README.md)
+[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf) · [User Guide](user-guide/README.md) · [Real-World Problems Solved](real-world-problems-solved/README.md)
 
 ## 🌟 Engineering Highlights
 
@@ -33,6 +35,23 @@ Developed by [Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullsta
 - **Domain modelling:** 16 JPA entities representing academic organization, teaching, attendance and identity.
 - **API and UI scope:** 16 REST controllers, 124 active HTTP method mapping annotations and 64 Angular components.
 - **Business workflows:** four application roles, student imports, attendance declarations, absence justification and semester-based course status transitions.
+
+## 💡 Real-World Problems Solved by FlexUMS
+
+### From Academic Challenges to Software Engineering Solutions
+
+*Identifying real needs. Designing meaningful solutions. Simplifying everyday academic workflows.*
+
+FlexUMS was inspired by real-world challenges I personally observed during my university years.
+
+Rather than focusing solely on implementing technical features, I designed and developed the application to address practical challenges in the organization, coordination and management of everyday academic workloads.
+
+Discover the problems that motivated the development of FlexUMS, the engineering solutions I implemented, and the practical value these solutions aim to deliver across all four university roles.
+
+**Problem Identification → Requirements Analysis → Engineering Design → Implementation → Practical Value**
+
+- 📖 [Explore the Real-World Problems and Engineering Solutions](./real-world-problems-solved/README.md)
+- 📄 [Download the Complete PDF Report](./real-world-problems-solved/FlexUMS_Real_World_Problems_Solved.pdf)
 
 ## 🌐 Protected Deployment & Demo Access
 
@@ -277,6 +296,8 @@ The backend contains one application context smoke test. The frontend declares 6
 
 ## 📚 Documentation
 
+- [Real-World Problems Solved by FlexUMS](./real-world-problems-solved/README.md): real academic challenges, engineering solutions and practical value.
+- [Real-World Problems Solved by FlexUMS — PDF Report](./real-world-problems-solved/FlexUMS_Real_World_Problems_Solved.pdf): complete report.
 - [Interactive User Guide](user-guide/README.md): 15 step-by-step interactive walkthroughs covering all four application roles and a complete academic scenario.
 - [Local Installation Guide](local-installation/README.md): step-by-step installation using Docker Compose.
 - [Sample Data Guide](sample-data/README.md): synthetic Excel datasets for student registration and course enrollment.
