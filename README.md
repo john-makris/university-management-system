@@ -16,13 +16,15 @@ Deployed as **[FlexUMS](https://auth.flexums.com/)** — Self-Hosted Portfolio D
 
 [![Real-World Problems Solved](https://img.shields.io/badge/FlexUMS-Real--World%20Problems%20Solved-0F766E?style=for-the-badge)](./real-world-problems-solved/README.md)
 
+[![Personal Engineering Story](https://img.shields.io/badge/FlexUMS-Personal%20Engineering%20Story-0F766E?style=for-the-badge)](./personal-engineering-story/README.md)
+
 ### 🌟 Independently designed. Hand-written code. Built from the ground up. No AI-assisted development.
 
 **One developer. One undergraduate thesis. ~3,500 hours of individual engineering effort. Zero AI-generated application code.**
 
 Developed by [Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/) at Harokopio University, this project brings together academic administration, teaching organization and student attendance management in an Angular and Spring Boot application backed by MySQL.
 
-[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf) · [User Guide](user-guide/README.md) · [Real-World Problems Solved](real-world-problems-solved/README.md)
+[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf) · [User Guide](user-guide/README.md) · [Real-World Problems Solved](real-world-problems-solved/README.md) · [Personal Engineering Story](personal-engineering-story/README.md)
 
 ## 🌟 Engineering Highlights
 
@@ -52,6 +54,21 @@ Discover the problems that motivated the development of FlexUMS, the engineering
 
 - 📖 [Explore the Real-World Problems and Engineering Solutions](./real-world-problems-solved/README.md)
 - 📄 [Download the Complete PDF Report](./real-world-problems-solved/FlexUMS_Real_World_Problems_Solved.pdf)
+
+## 👨‍💻 Personal Engineering Story
+
+### From Curiosity to Creation — My Journey into Software Engineering
+
+*One developer. Approximately 3,500 hours. A passion for solving real-world problems. A journey that began before generative AI.*
+
+Behind FlexUMS lies a personal journey of **curiosity, sacrifice, discipline, perseverance and continuous learning**.
+
+Discover how my first end-to-end software engineering project shaped my professional identity, helped me secure my first opportunity in software engineering, and inspired my evolution from understanding **HOW** technologies work to understanding **WHY** they work.
+
+**Built from curiosity. Driven by the joy of creating. Evolved through continuous learning.**
+
+- 📖 [Read the Personal Engineering Story](./personal-engineering-story/README.md)
+- 📄 [Download the Personal Engineering Story (PDF)](./personal-engineering-story/FlexUMS_Personal_Engineering_Story.pdf)
 
 ## 🌐 Protected Deployment & Demo Access
 
@@ -298,6 +315,8 @@ The backend contains one application context smoke test. The frontend declares 6
 
 - [Real-World Problems Solved by FlexUMS](./real-world-problems-solved/README.md): real academic challenges, engineering solutions and practical value.
 - [Real-World Problems Solved by FlexUMS — PDF Report](./real-world-problems-solved/FlexUMS_Real_World_Problems_Solved.pdf): complete report.
+- [Personal Engineering Story](./personal-engineering-story/README.md): the personal journey, sacrifices and engineering philosophy behind FlexUMS.
+- [Personal Engineering Story — PDF](./personal-engineering-story/FlexUMS_Personal_Engineering_Story.pdf): complete personal engineering story.
 - [Interactive User Guide](user-guide/README.md): 15 step-by-step interactive walkthroughs covering all four application roles and a complete academic scenario.
 - [Local Installation Guide](local-installation/README.md): step-by-step installation using Docker Compose.
 - [Sample Data Guide](sample-data/README.md): synthetic Excel datasets for student registration and course enrollment.
