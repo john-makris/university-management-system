@@ -14,7 +14,7 @@ Deployed as **[FlexUMS](https://auth.flexums.com/)** — Self-Hosted Portfolio D
 
 ![Original Development — No AI](https://img.shields.io/badge/Original%20Development-No%20AI-475569?style=flat-square)
 
-[![Watch Full Demo](https://img.shields.io/badge/YouTube-Watch%20Full%20Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/aZZTxA98FJo)
+[![Watch Full Demo](https://img.shields.io/badge/YouTube-Watch%20Full%20Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/eKfoo53JYA8)
 
 [![Real-World Problems Solved](https://img.shields.io/badge/FlexUMS-Real--World%20Problems%20Solved-0F766E?style=for-the-badge)](./real-world-problems-solved/README.md)
 
@@ -26,15 +26,15 @@ Deployed as **[FlexUMS](https://auth.flexums.com/)** — Self-Hosted Portfolio D
 
 Developed by [Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/) at Harokopio University, this project brings together academic administration, teaching organization and student attendance management in an Angular and Spring Boot application backed by MySQL.
 
-[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf) · [User Guide](user-guide/README.md) · [Real-World Problems Solved](real-world-problems-solved/README.md) · [Personal Engineering Story](personal-engineering-story/README.md) · [Full Application Demo](https://youtu.be/aZZTxA98FJo)
+[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf) · [User Guide](user-guide/README.md) · [Real-World Problems Solved](real-world-problems-solved/README.md) · [Personal Engineering Story](personal-engineering-story/README.md) · [Full Application Demo](https://youtu.be/eKfoo53JYA8)
 
 ## 🎬 Full Application Demonstration
 
 Watch the **36-minute, 38-second** application demonstration, covering academic workflows across all four roles: **Administrator, Teacher, Student and Secretary**.
 
-[![Watch the FlexUMS Full Application Demo](https://i.ytimg.com/vi/aZZTxA98FJo/hqdefault.jpg)](https://youtu.be/aZZTxA98FJo)
+[![Watch the FlexUMS Full Application Demo](https://i.ytimg.com/vi/eKfoo53JYA8/hqdefault.jpg)](https://youtu.be/eKfoo53JYA8)
 
-▶ [Watch the Full FlexUMS Application Demo (36:38)](https://youtu.be/aZZTxA98FJo)
+▶ [Watch the Full FlexUMS Application Demo (36:38)](https://youtu.be/eKfoo53JYA8)
 
 The video is available without requesting access to the protected live demonstration environment.
 
@@ -325,7 +325,7 @@ The backend contains one application context smoke test. The frontend declares 6
 
 ## 📚 Documentation
 
-- [Full Application Demonstration — YouTube](https://youtu.be/aZZTxA98FJo): 36:38 video covering all four application roles.
+- [Full Application Demonstration — YouTube](https://youtu.be/eKfoo53JYA8): 36:38 video covering all four application roles.
 - [Real-World Problems Solved by FlexUMS](./real-world-problems-solved/README.md): real academic challenges, engineering solutions and practical value.
 - [Real-World Problems Solved by FlexUMS — PDF Report](./real-world-problems-solved/FlexUMS_Real_World_Problems_Solved.pdf): complete report.
 - [Personal Engineering Story](./personal-engineering-story/README.md): the personal journey, sacrifices and engineering philosophy behind FlexUMS.
