@@ -20,13 +20,15 @@ Deployed as **[FlexUMS](https://auth.flexums.com/)** — Self-Hosted Portfolio D
 
 [![Personal Engineering Story](https://img.shields.io/badge/FlexUMS-Personal%20Engineering%20Story-0F766E?style=for-the-badge)](./personal-engineering-story/README.md)
 
+[![Acknowledgements](https://img.shields.io/badge/FlexUMS-Acknowledgements-0F766E?style=for-the-badge)](./acknowledgements/README.md)
+
 ### 🌟 Independently designed. Hand-written code. Built from the ground up. No AI-assisted development.
 
 **One developer. One undergraduate thesis. ~3,500 hours of individual engineering effort. Zero AI-generated application code.**
 
 Developed by [Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/) at Harokopio University, this project brings together academic administration, teaching organization and student attendance management in an Angular and Spring Boot application backed by MySQL.
 
-[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf) · [User Guide](user-guide/README.md) · [Real-World Problems Solved](real-world-problems-solved/README.md) · [Personal Engineering Story](personal-engineering-story/README.md) · [Full Application Demo](https://youtu.be/eKfoo53JYA8)
+[Backend source](https://github.com/john-makris/pms-backend) · [Frontend source](https://github.com/john-makris/pms-frontend) · [Greek UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/main) · [English UML & ERD](https://github.com/john-makris/pms-uml-diagrams/tree/english) · [Original thesis](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) · [English thesis](thesis/Ioannis_Makris_Thesis_English.pdf) · [User Guide](user-guide/README.md) · [Real-World Problems Solved](real-world-problems-solved/README.md) · [Personal Engineering Story](personal-engineering-story/README.md) · [Full Application Demo](https://youtu.be/eKfoo53JYA8) · [Acknowledgements](./acknowledgements/README.md)
 
 ## 🎬 Full Application Demonstration
 
@@ -325,6 +327,7 @@ The backend contains one application context smoke test. The frontend declares 6
 
 ## 📚 Documentation
 
+- [Acknowledgements — The Educators Behind My Learning Journey](./acknowledgements/README.md): academic supervision, educators and learning resources.
 - [Full Application Demonstration — YouTube](https://youtu.be/eKfoo53JYA8): 36:38 video covering all four application roles.
 - [Real-World Problems Solved by FlexUMS](./real-world-problems-solved/README.md): real academic challenges, engineering solutions and practical value.
 - [Real-World Problems Solved by FlexUMS — PDF Report](./real-world-problems-solved/FlexUMS_Real_World_Problems_Solved.pdf): complete report.
@@ -381,9 +384,11 @@ The deployment is intended for controlled portfolio demonstrations. No claim of 
 
 **[Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/)** — individual developer and thesis author.
 
-Academic supervision: Anargyros Tsadimas, Harokopio University.
+Academic supervision: [Anargyros Tsadimas](https://www.linkedin.com/in/tsadimas/), Harokopio University.
 
 I would also like to acknowledge the developer community and the educational resources that helped me learn the technologies, understand new concepts and develop my approach to software engineering.
+
+🙏 [Acknowledgements — The Educators Behind My Learning Journey](./acknowledgements/README.md)
 
 ## 📄 Licensing
 
